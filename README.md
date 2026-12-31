@@ -13,9 +13,6 @@ Adds collapsible code snippets and an auto-collapse toggle to the Duck.ai chat i
 
 1. Install a userscript manager such as **Tampermonkey** or **Violentmonkey**.
 2. Install the `duckai-code-collapser.user.js` script from this repository.
-3. (Optional) Install `duckai-tools.user.css` if you are using the shared DuckAI Tools theme.
-
-**Match Pattern**: `https://duck.ai/*`
 
 ## Usage
 
